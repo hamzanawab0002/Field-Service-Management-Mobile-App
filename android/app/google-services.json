@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "460180829911",
+    "project_id": "fieldserviceapp-c893a",
+    "storage_bucket": "fieldserviceapp-c893a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:460180829911:android:592b99f815597bf4e16292",
+        "android_client_info": {
+          "package_name": "com.example.field_service_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBigWvKQBM1BsBn2wT9t7nV8ZmEQeLd4zc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
